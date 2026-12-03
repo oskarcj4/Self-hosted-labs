@@ -10,7 +10,7 @@
 
 # 💸 Adiós a las plataformas que te cobran una fortuna por aprender hacking
 
-### 102 laboratorios reales de DevSecOps, SRE, respuesta a incidentes y hardening.<br>En tu máquina. Gratis. Con un solo comando.
+### +200 laboratorios reales de DevSecOps, SRE, respuesta a incidentes y hardening.<br>En tu máquina. Gratis. Con un solo comando.
 
 ```bash
 python server.py
@@ -44,7 +44,7 @@ navegador, botón de **Validar**— pero corriendo **100 % en local** sobre Dock
 ## ⚡ Arranque en 30 segundos
 
 ```bash
-git clone <este-repo> terminalcero-lab
+git clone https://github.com/oskarcj4/Self-hosted-labs.git terminalcero-lab
 cd terminalcero-lab
 python server.py          # en Linux/macOS: python3 server.py
 ```
@@ -364,6 +364,7 @@ labs/NN-nombre/
 ├── setup/plant.sh       # planta el escenario roto
 ├── check.sh             # validador: sale 0 si todo OK y deja la marca de "resuelto"
 └── solucion/
+    ├── GUIA.md          # resolución guiada (formato en GUIA-ESTILO.md)
     ├── SOLUCION.md      # el paso a paso explicado
     └── solve.sh         # solución automática (sirve para probar el lab)
 ```
