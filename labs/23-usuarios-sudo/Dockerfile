@@ -9,7 +9,8 @@ RUN curl -fsSL https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.x86_
       -o /usr/local/bin/ttyd && chmod +x /usr/local/bin/ttyd
 RUN useradd -m -s /bin/bash analista \
     && echo 'analista:analista' | chpasswd \
-    && echo 'analista ALL=(ALL) NOPASSWD:ALL' > /etc/sudoers.d/analista
+    && echo 'analista ALL=(ALL) NOPASSWD:ALL' > /etc/sudoers.d/analista \
+    && chmod 0440 /etc/sudoers.d/analista
 COPY setup/plant.sh /opt/lab/plant.sh
 COPY check.sh /opt/lab/check.sh
 COPY RETO.md /RETO.md
