@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+[ "$(id -u)" -eq 0 ] || exec sudo -n bash "$0" "$@"
 # Al pasar, deja la marca de "resuelto": la plataforma destruye el lab poco después.
 trap '[ $? -eq 0 ] && { touch /tmp/.tclab-solved 2>/dev/null; echo "⏳ Lab resuelto: se autodestruirá en ~1 minuto."; }' EXIT
 # Validador del Lab 23.
